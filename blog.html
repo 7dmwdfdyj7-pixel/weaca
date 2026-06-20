@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sessizliğin İçindeki Cevap: Neden Kendimizi Duymakta Bu Kadar Zorlanıyoruz? — We Academy" />
+  <title>Sessizliğin İçindeki Cevap — We Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .article-nav { background: rgba(244,240,235,0.97); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 1px 0 rgba(18,18,18,0.08); }
+    .article-wrap { max-width: 780px; margin: 0 auto; padding: 0 clamp(20px,5vw,48px); }
+    .article-hero { padding: 140px 0 80px; background: var(--bg); border-bottom: 1px solid var(--border); }
+    .article-hero__cat { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--red); display: block; margin-bottom: 20px; }
+    .article-hero__title { font-family: var(--font-serif); font-size: clamp(2rem, 5vw, 4rem); font-weight: 300; line-height: 1.14; letter-spacing: -0.01em; margin-bottom: 28px; }
+    .article-hero__sub { font-size: 1.05rem; font-weight: 400; line-height: 1.8; color: var(--muted); margin-bottom: 36px; max-width: 640px; }
+    .article-hero__meta { display: flex; align-items: center; gap: 20px; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.08em; color: rgba(18,18,18,0.4); }
+    .article-hero__meta span { display: flex; align-items: center; gap: 6px; }
+    .article-img-wrap { width: 100%; aspect-ratio: 16/7; background: var(--bg-2); overflow: hidden; margin: 60px 0; }
+    .article-img-wrap svg { width: 100%; height: 100%; }
+    .article-body { padding: 60px 0 120px; }
+    .article-body p { font-size: 1.05rem; font-weight: 400; line-height: 1.9; color: var(--text); margin-bottom: 28px; }
+    .article-body h2 { font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 400; letter-spacing: -0.01em; line-height: 1.2; margin: 56px 0 24px; }
+    .article-body blockquote { border-left: 2px solid var(--red); padding: 8px 0 8px 28px; margin: 40px 0; }
+    .article-body blockquote p { font-family: var(--font-serif); font-size: clamp(1.2rem, 2.5vw, 1.7rem); font-style: italic; font-weight: 300; color: var(--text); margin-bottom: 8px; }
+    .article-body blockquote cite { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); font-style: normal; }
+    .article-back { display: inline-flex; align-items: center; gap: 8px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; color: var(--red); margin-bottom: 48px; transition: gap 0.3s; }
+    .article-back:hover { gap: 12px; }
+    @media (max-width: 640px) { .article-body p { font-size: 0.95rem; } }
+  </style>
+</head>
+<body>
+
+<nav class="nav article-nav" id="nav" role="navigation" aria-label="Ana navigasyon">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="We Academy Ana Sayfa">
+      <span class="logo-circle" aria-hidden="true">We</span>
+      <span class="logo-wordmark">ACADEMY</span>
+    </a>
+    <ul class="nav__links" role="list">
+      <li><a href="index.html#hakkimizda" class="nav__link">Hakkımızda</a></li>
+      <li><a href="index.html#ekip" class="nav__link">Ekip</a></li>
+      <li><a href="index.html#blog" class="nav__link">Blog</a></li>
+      <li><a href="index.html#tanisma" class="nav__link">Tanışma Çemberi</a></li>
+      <li><a href="index.html#iletisim" class="nav__link nav__link--accent">Bize Ulaşın</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Menüyü aç" aria-expanded="false">
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu__inner">
+    <ul class="mobile-menu__list" role="list">
+      <li><a href="index.html#hakkimizda" class="mobile-menu__link">Hakkımızda</a></li>
+      <li><a href="index.html#ekip" class="mobile-menu__link">Ekip</a></li>
+      <li><a href="index.html#blog" class="mobile-menu__link">Blog</a></li>
+      <li><a href="index.html#tanisma" class="mobile-menu__link">Tanışma Çemberi</a></li>
+      <li><a href="index.html#iletisim" class="mobile-menu__link">Bize Ulaşın</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Article Header -->
+<header class="article-hero">
+  <div class="article-wrap">
+    <a href="index.html#blog" class="article-back">← Okuma Köşesi</a>
+    <span class="article-hero__cat">Mindfulness</span>
+    <h1 class="article-hero__title">Sessizliğin İçindeki Cevap: Neden Kendimizi Duymakta Bu Kadar Zorlanıyoruz?</h1>
+    <p class="article-hero__sub">Modern çağın en sessiz krizi: Kendi sesimizi duymayı unutmak.</p>
+    <div class="article-hero__meta">
+      <span>28.03.2026</span>
+      <span>·</span>
+      <span>We Academy</span>
+    </div>
+  </div>
+</header>
+
+<!-- Cover Image -->
+<div class="article-wrap">
+  <div class="article-img-wrap">
+    <svg viewBox="0 0 900 360" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Makale görseli: sessizlikte dinleme figürü">
+      <rect width="900" height="360" fill="#ECE8E3"/>
+      <circle cx="450" cy="180" r="130" stroke="#B48A68" stroke-width="0.8" opacity=".2"/>
+      <circle cx="450" cy="180" r="90" stroke="#B48A68" stroke-width="0.7" opacity=".15"/>
+      <circle cx="450" cy="150" r="26" stroke="#B48A68" stroke-width="1" opacity=".45"/>
+      <path d="M432 176 C426 198 418 212 412 232" stroke="#B48A68" stroke-width="1" stroke-linecap="round" opacity=".45"/>
+      <path d="M468 176 C474 198 482 212 488 232" stroke="#B48A68" stroke-width="1" stroke-linecap="round" opacity=".45"/>
+      <path d="M412 232 C426 238 474 238 488 232" stroke="#B48A68" stroke-width="1" stroke-linecap="round" opacity=".45"/>
+      <path d="M366 148 C352 130 348 110 358 92" stroke="#CD383E" stroke-width="0.9" stroke-linecap="round" opacity=".2"/>
+      <path d="M350 156 C332 132 328 104 340 80" stroke="#CD383E" stroke-width="0.7" stroke-linecap="round" opacity=".13"/>
+      <path d="M534 148 C548 130 552 110 542 92" stroke="#CD383E" stroke-width="0.9" stroke-linecap="round" opacity=".2"/>
+      <path d="M550 156 C568 132 572 104 560 80" stroke="#CD383E" stroke-width="0.7" stroke-linecap="round" opacity=".13"/>
+    </svg>
+  </div>
+</div>
+
+<!-- Article Body -->
+<main class="article-body">
+  <div class="article-wrap">
+
+    <p>Gün boyunca kaç kez duraksadınız? Gerçekten, kasıtlı olarak, hiçbir şey yapmadan duraksadınız? Bildirimleri kapatmak için değil, bir sonraki toplantıya geç kalmamak için değil — sadece var olmak için?</p>
+
+    <p>Büyük olasılıkla, bu soruya verilen yanıt "neredeyse hiç" olacak. Ve bu, modern çağın belki de en hafif geçiştirilen krizidir: Kendi sesimizi duymayı unutmak.</p>
+
+    <h2>Sessizlikten Kaçış: Zihnin Gürültüye İhtiyacı</h2>
+
+    <p>2014 yılında Virginia Üniversitesi'nde yürütülen bir araştırmada, katılımcılardan 6 ila 15 dakika boyunca düşüncelerine kalmalarının istendiği sessiz bir odada oturmaları istendi. Çoğunluğu bunu son derece rahatsız edici buldu. Hatta bir kısım katılımcı, sessizlikten kaçmak için kendilerine elektrik şoku uygulamayı tercih etti.</p>
+
+    <p>Bu bulgu şaşırtıcı değil — aslında oldukça tanıdık. Zira günümüzde sessizlik, bir mükâfat olmaktan çıkmış; neredeyse bir ceza gibi hissettirmeye başlamıştır.</p>
+
+    <blockquote>
+      <p>"Tüm insanlığın mutsuzluğu, tek bir odada sessizce oturamamasından kaynaklanır."</p>
+      <cite>Blaise Pascal · Düşünceler</cite>
+    </blockquote>
+
+    <p>Pascal bu satırları 17. yüzyılda yazdı. Oysa bu fikir, akıllı telefonlar, sosyal medya ve sürekli bağlantı çağında hiç olmadığı kadar güncel. Zihnimiz, boşluktan kaçmak için programlanmış gibi görünmektedir — çünkü boşluk, yüzleşmek istemediğimiz şeyleri gün yüzüne çıkarır.</p>
+
+    <h2>Stoacılık: İçe Dönüşün Erdemi</h2>
+
+    <p>Marcus Aurelius, her sabah şu soruyu sorarak güne başlardı: "Bugün kim olmak istiyorum?" Bu, bir yapılacaklar listesi değildi. Bir iç ses dinleme ritüeliydi.</p>
+
+    <p>Stoacı gelenek, dış dünyanın gürültüsünden bağımsız olarak iç dünyanın sesine kulak vermeyi bir erdem olarak konumlandırır. Epiktetos şöyle der: "İnsanları rahatsız eden şeyler değil, şeyler hakkındaki görüşleridir." Bu görüşlerin ne olduğunu anlamak ise ancak sessizlikte mümkündür.</p>
+
+    <h2>Budist Mindfulness: Şimdiye Dönmek</h2>
+
+    <p>Budist mindfulness pratiği, zihni "şimdi"ye sabitleme sanatıdır. Pali dilinde "sati" (farkındalık) olarak bilinen bu kavram, geçmişe ya da geleceğe değil — tam da bu ana, tam da bu nefese dikkat vermeyi içerir.</p>
+
+    <p>Modern MBSR (Mindfulness Temelli Stres Azaltma) programları, bu antik pratiği bilimsel bir çerçeveye oturtmuştur. Jon Kabat-Zinn'in başlattığı bu hareket, farkındalığın yalnızca ruhsal bir kavram değil; kaygıyı azaltan, odaklanmayı artıran ve duygusal düzenlemeyi güçlendiren bir beceri olduğunu defalarca ortaya koymuştur.</p>
+
+    <h2>Pozitif Psikoloji: Öz-Farkındalık Bir Lüks Değil</h2>
+
+    <p>Martin Seligman'ın geliştirdiği PERMA modeli — olumlu duygular (Positive emotions), katılım (Engagement), ilişkiler (Relationships), anlam (Meaning) ve başarı (Accomplishment) — refah için beş temel bileşeni tanımlar. Bu bileşenlerin hepsinin kökünde ise tek bir şey yatar: Kendinizi tanımak.</p>
+
+    <p>Öz-farkındalık olmadan, hangi duygular yaşadığınızı bilemezsiniz. Hangi ilişkilerin size enerji verdiğini ya da tükettiğini ayırt edemezsiniz. Neyin sizin için anlamlı olduğunu ve neyin sadece toplumsal beklenti olduğunu fark edemezsiniz.</p>
+
+    <blockquote>
+      <p>"Kendini bilmek tüm bilgeliğin başlangıcıdır."</p>
+      <cite>Aristoteles</cite>
+    </blockquote>
+
+    <h2>Peki Ne Yapabiliriz?</h2>
+
+    <p>Kendimizi duymak için heroik bir eylem gerekmez. Günde on dakika ekrandan uzak durmak, sabah kahvenizi telefonunuza bakarak değil pencerenize bakarak içmek, ya da yürürken kulaklıklarınızı çıkarmak — bunların her biri küçük ama derin bir fark yaratabilir.</p>
+
+    <p>We Academy'de buna "sessizlik pratiği" diyoruz. Bu, meditasyon odaları ya da yoga stüdyoları gerektirmez. Sadece bir niyet gerektirir: Bugün, bir an için, kendi sesimi dinleyeceğim.</p>
+
+    <p>Kendi sesinize kulak vermeye hazır mısınız?</p>
+
+  </div>
+</main>
+
+<!-- Newsletter CTA -->
+<section class="newsletter" style="margin-top: 0;">
+  <div class="wc-blob wc-blob--nl" aria-hidden="true"></div>
+  <div class="container">
+    <div class="newsletter__inner">
+      <div class="newsletter__content">
+        <p class="label">Bülten</p>
+        <h2 class="newsletter__heading">Haftalık Bilgelik Notları</h2>
+        <p class="newsletter__sub">Mindfulness, felsefe ve kişisel gelişim üzerine seçkilerimizi her hafta gelen kutunuza ulaştıralım.</p>
+      </div>
+      <div class="newsletter__form-wrap">
+        <form class="newsletter__form" id="newsletterForm" novalidate>
+          <div class="newsletter__row">
+            <label for="nlEmail" class="sr-only">E-posta adresiniz</label>
+            <input type="email" id="nlEmail" name="email" class="newsletter__input" placeholder="E-posta adresiniz" required />
+            <button type="submit" class="btn btn--red">Abone Ol</button>
+          </div>
+          <p class="newsletter__error" id="nlError">Lütfen geçerli bir e-posta adresi girin.</p>
+        </form>
+        <p class="newsletter__success" id="nlSuccess">Hoş geldiniz. Bilgelik notları yolda.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wc-blob wc-blob--f1" aria-hidden="true"></div>
+  <div class="wc-blob wc-blob--f2" aria-hidden="true"></div>
+  <div class="container">
+    <div class="footer__top">
+      <a href="index.html" class="footer__logo">
+        <span class="logo-circle">We</span>
+        <span class="logo-wordmark">ACADEMY</span>
+      </a>
+      <nav class="footer__nav">
+        <a href="index.html#hakkimizda" class="footer__link">Hakkımızda</a>
+        <a href="index.html#ekip" class="footer__link">Ekip</a>
+        <a href="index.html#blog" class="footer__link">Blog</a>
+        <a href="index.html#tanisma" class="footer__link">Tanışma Çemberi</a>
+        <a href="index.html#iletisim" class="footer__link">Bize Ulaşın</a>
+      </nav>
+    </div>
+    <div class="footer__divider"></div>
+    <div class="footer__bottom">
+      <p class="footer__tagline">İyilik ve Bilgelik Akademisi</p>
+      <p class="footer__copy">&copy; 2026 We Academy. Tüm hakları saklıdır.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

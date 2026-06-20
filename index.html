@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="İyilik ve Bilgelik Akademisi — Felsefe, psikoloji ve mindfulness'ı harmanlayan We Academy." />
+  <title>We Academy — İyilik ve Bilgelik Akademisi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════ -->
+<nav class="nav" id="nav" role="navigation" aria-label="Ana navigasyon">
+  <div class="nav__inner">
+    <a href="#" class="nav__logo" aria-label="We Academy Ana Sayfa">
+      <span class="logo-circle" aria-hidden="true">We</span>
+      <span class="logo-wordmark">ACADEMY</span>
+    </a>
+    <ul class="nav__links" id="navLinks" role="list">
+      <li><a href="#hakkimizda" class="nav__link">Hakkımızda</a></li>
+      <li><a href="#ekip" class="nav__link">Ekip</a></li>
+      <li><a href="#blog" class="nav__link">Blog</a></li>
+      <li><a href="#tanisma" class="nav__link">Tanışma Çemberi</a></li>
+      <li><a href="#iletisim" class="nav__link nav__link--accent">Bize Ulaşın</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobileMenu">
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true" role="dialog" aria-label="Mobil menü">
+  <div class="mobile-menu__inner">
+    <ul class="mobile-menu__list" role="list">
+      <li><a href="#hakkimizda" class="mobile-menu__link">Hakkımızda</a></li>
+      <li><a href="#ekip" class="mobile-menu__link">Ekip</a></li>
+      <li><a href="#blog" class="mobile-menu__link">Blog</a></li>
+      <li><a href="#tanisma" class="mobile-menu__link">Tanışma Çemberi</a></li>
+      <li><a href="#iletisim" class="mobile-menu__link">Bize Ulaşın</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="wc-blob wc-blob--h1" aria-hidden="true"></div>
+  <div class="wc-blob wc-blob--h2" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">İyilik ve Bilgelik Akademisi</p>
+      <h1 class="hero__title reveal">We are Now.</h1>
+      <p class="hero__body reveal">Felsefe, psikoloji ve mindfulness'ı harmanlayan We Academy; "Ben"den "Biz"e evrimi ile toplumsal dönüşümün adresi.</p>
+      <div class="hero__cta reveal">
+        <a href="#hakkimizda" class="btn btn--red">Keşfet</a>
+        <a href="#blog" class="btn btn--ghost">Okuma Köşesi</a>
+      </div>
+    </div>
+    <div class="hero__visual" aria-hidden="true">
+      <!-- Two figures connected — editorial line illustration -->
+      <svg class="hero-illo" viewBox="0 0 380 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Figure left -->
+        <circle cx="105" cy="80" r="26" stroke="#121212" stroke-width="1.1"/>
+        <path d="M105 106 C103 132 95 148 88 178" stroke="#121212" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M105 130 C118 142 130 138 138 126" stroke="#121212" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M105 130 C92 142 78 138 70 127" stroke="#121212" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M88 178 C84 205 85 225 87 248" stroke="#121212" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M88 178 C100 196 110 200 116 216" stroke="#121212" stroke-width="1.1" stroke-linecap="round"/>
+        <!-- Figure right -->
+        <circle cx="275" cy="80" r="26" stroke="#121212" stroke-width="1.1"/>
+        <path d="M275 106 C277 132 285 148 292 178" stroke="#121212" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M275 130 C262 142 250 138 242 126" stroke="#121212" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M275 130 C288 142 302 138 310 127" stroke="#121212" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M292 178 C296 205 295 225 293 248" stroke="#121212" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M292 178 C280 196 270 200 264 216" stroke="#121212" stroke-width="1.1" stroke-linecap="round"/>
+        <!-- Connecting thread -->
+        <path d="M130 76 C190 52 248 52 250 76" stroke="#CD383E" stroke-width="0.9" stroke-dasharray="4 7" stroke-linecap="round" opacity="0.8"/>
+        <!-- Organic enclosing oval -->
+        <ellipse cx="190" cy="310" rx="140" ry="88" stroke="#B48A68" stroke-width="0.8" opacity="0.35"/>
+        <!-- Floating dots -->
+        <circle cx="50" cy="360" r="3.5" fill="#CD383E" opacity="0.22"/>
+        <circle cx="330" cy="355" r="3.5" fill="#B48A68" opacity="0.3"/>
+        <circle cx="190" cy="420" r="5" fill="#121212" opacity="0.07"/>
+        <!-- Thin base line -->
+        <line x1="40" y1="380" x2="340" y2="380" stroke="#121212" stroke-width="0.5" opacity="0.15"/>
+      </svg>
+    </div>
+  </div>
+  <div class="hero__scroll-hint" aria-hidden="true"><span class="scroll-line"></span></div>
+</section>
+
+<!-- ══════════════════════════════════════
+     MISSION
+══════════════════════════════════════ -->
+<section class="mission" id="hakkimizda">
+  <div class="wc-blob wc-blob--mission" aria-hidden="true"></div>
+  <div class="container">
+    <div class="mission__header">
+      <p class="label reveal">Misyonumuz</p>
+      <h2 class="mission__heading reveal">Modern çağın krizlerine karşı bir cevap.</h2>
+      <p class="mission__lead reveal">Stres, etik yozlaşma ve toplumsal kopukluk çağında; bilgiyi yaşama dönüştüren derin ve insancıl bir ekosistem yaratıyoruz.</p>
+    </div>
+    <div class="mission__cards">
+
+      <div class="m-card reveal">
+        <div class="m-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none" stroke="#CD383E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M28 48 C28 30 14 22 14 10 C19 15 28 20 28 20 C28 20 37 15 42 10 C42 22 28 30 28 48Z"/>
+            <path d="M28 48 C28 33 8 26 4 16 C11 18 20 26 28 34" opacity=".55"/>
+            <path d="M28 48 C28 33 48 26 52 16 C45 18 36 26 28 34" opacity=".55"/>
+          </svg>
+        </div>
+        <h3 class="m-card__title">Eudaimonia Yolculuğu</h3>
+        <p class="m-card__body">Mutluluğun sadece haz olmadığı, potansiyelini gerçekleştirme ve anlam bulma sürecinde olduğu bir yaşam biçimi.</p>
+      </div>
+
+      <div class="m-card reveal">
+        <div class="m-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none" stroke="#CD383E" stroke-width="1.2" stroke-linecap="round">
+            <circle cx="20" cy="28" r="14"/>
+            <circle cx="36" cy="28" r="14"/>
+            <path d="M28 17 C32 21 32 35 28 39" opacity=".5"/>
+          </svg>
+        </div>
+        <h3 class="m-card__title">"Ben"den "Biz"e</h3>
+        <p class="m-card__body">Bireysel içgörüyü kolektif bilince dönüştürmek; toplumsal sorunlara şefkatli çözümler üretmek.</p>
+      </div>
+
+      <div class="m-card reveal">
+        <div class="m-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none" stroke="#CD383E" stroke-width="1.2" stroke-linecap="round">
+            <path d="M28 48 L28 24"/>
+            <path d="M28 30 L18 22 M28 30 L38 22"/>
+            <path d="M28 38 L15 30 M28 38 L41 30"/>
+            <circle cx="28" cy="16" r="8"/>
+            <line x1="20" y1="48" x2="36" y2="48"/>
+          </svg>
+        </div>
+        <h3 class="m-card__title">Köklü Bir Felsefe</h3>
+        <p class="m-card__body">Stoacılık, Budist mindfulness ve pozitif psikolojinin en güçlü araçlarını günlük yaşama entegre etmek.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     STATISTICS
+══════════════════════════════════════ -->
+<section class="stats">
+  <div class="container">
+    <div class="stats__grid">
+      <div class="stat reveal">
+        <span class="stat__num">5+</span>
+        <span class="stat__label">Şehir &amp; Ülke</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__num">200+</span>
+        <span class="stat__label">Etkinlik Katılımcısı</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__num">12+</span>
+        <span class="stat__label">Uzman Eğitmen</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__num">3</span>
+        <span class="stat__label">Yıllık Deneyim</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CORE VALUES
+══════════════════════════════════════ -->
+<section class="values" id="degerler">
+  <div class="wc-blob wc-blob--values" aria-hidden="true"></div>
+  <div class="container">
+    <div class="values__header">
+      <p class="label reveal">Temel Değerlerimiz</p>
+      <h2 class="values__heading reveal">Neden We Academy?</h2>
+    </div>
+    <div class="values__grid">
+
+      <div class="v-card reveal">
+        <div class="v-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#B48A68" stroke-width="1.3" stroke-linecap="round">
+            <ellipse cx="24" cy="24" rx="19" ry="11"/>
+            <circle cx="24" cy="24" r="6"/>
+            <circle cx="24" cy="24" r="2.2" fill="#B48A68"/>
+          </svg>
+        </div>
+        <h3 class="v-card__title">Öz-Farkındalık</h3>
+        <p class="v-card__body">Kendini tanıma, zihnin işleyişini anlama ve şefkatli bir gözlemci olma pratiği.</p>
+      </div>
+
+      <div class="v-card reveal">
+        <div class="v-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#B48A68" stroke-width="1.3" stroke-linecap="round">
+            <line x1="24" y1="7" x2="24" y2="42"/>
+            <line x1="11" y1="18" x2="37" y2="18"/>
+            <path d="M5 27 C5 23 17 23 17 27 C17 31 5 31 5 27Z"/>
+            <path d="M31 27 C31 23 43 23 43 27 C43 31 31 31 31 27Z"/>
+            <circle cx="24" cy="7" r="3"/>
+          </svg>
+        </div>
+        <h3 class="v-card__title">Ölçülülük</h3>
+        <p class="v-card__body">Duygularda ve eylemlerde dengeyi bulma, aşırılıklardan uzak durma bilgeliği.</p>
+      </div>
+
+      <div class="v-card reveal">
+        <div class="v-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#B48A68" stroke-width="1.3" stroke-linecap="round">
+            <path d="M24 36 C16 36 9 30 9 22 C9 14 16 8 24 8 C32 8 39 14 39 22 C39 30 32 36 24 36Z"/>
+            <line x1="24" y1="36" x2="24" y2="42"/>
+            <line x1="17" y1="42" x2="31" y2="42"/>
+            <circle cx="24" cy="22" r="4"/>
+            <line x1="24" y1="2" x2="24" y2="6"/>
+            <line x1="36" y1="5" x2="33" y2="8"/>
+            <line x1="12" y1="5" x2="15" y2="8"/>
+          </svg>
+        </div>
+        <h3 class="v-card__title">Pratik Bilgelik</h3>
+        <p class="v-card__body">Teorik bilgiyi hayatta doğru kararlar vermek için dönüştürme becerisi (Phronesis).</p>
+      </div>
+
+      <div class="v-card reveal">
+        <div class="v-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#B48A68" stroke-width="1.3" stroke-linecap="round">
+            <path d="M8 10 C8 8 10 6 13 6 L35 6 C38 6 40 8 40 11 L40 28 C40 31 38 33 35 33 L21 33 L13 41 L13 33 C10 33 8 31 8 28 Z"/>
+            <line x1="17" y1="16" x2="31" y2="16"/>
+            <line x1="17" y1="22" x2="27" y2="22"/>
+          </svg>
+        </div>
+        <h3 class="v-card__title">Samimiyet</h3>
+        <p class="v-card__body">Gerçeği nezaketle söyleme ve açık yürekli, savunmasız iletişim kurma cesareti.</p>
+      </div>
+
+      <div class="v-card reveal">
+        <div class="v-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="#B48A68" stroke-width="1.3" stroke-linecap="round">
+            <path d="M24 38 C24 38 7 27 7 17 C7 11 11 7 17 7 C20 7 24 10 24 10 C24 10 28 7 31 7 C37 7 41 11 41 17 C41 27 24 38 24 38Z"/>
+            <path d="M16 22 C20 18 28 18 32 22" opacity=".55"/>
+          </svg>
+        </div>
+        <h3 class="v-card__title">Radikal Şefkat</h3>
+        <p class="v-card__body">Hem kendine hem evrene karşı yargısız, kapsayıcı sevgi ve nezaketi yaşatmak.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TEAM
+══════════════════════════════════════ -->
+<section class="team" id="ekip">
+  <div class="container">
+    <div class="team__header">
+      <p class="label reveal">Kadromuz</p>
+      <h2 class="team__heading reveal">Biz Kimiz?</h2>
+      <p class="team__sub reveal">Psikologlar, felsefeciler, mindfulness eğitmenleri ve iş dünyası liderlerinden oluşan geniş bir ekosistem.</p>
+    </div>
+    <div class="team__grid">
+
+      <article class="t-card reveal">
+        <div class="t-card__portrait">
+          <div class="portrait-placeholder" aria-label="Fotoğraf yakında eklenecek">
+            <svg viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="100" cy="80" r="38" stroke="#B48A68" stroke-width="0.9" opacity="0.5"/>
+              <path d="M22 240 C22 180 42 158 100 158 C158 158 178 180 178 240" stroke="#B48A68" stroke-width="0.9" opacity="0.5"/>
+            </svg>
+          </div>
+        </div>
+        <div class="t-card__body">
+          <h3 class="t-card__name">Dr. Selin Kaya</h3>
+          <p class="t-card__role">Klinik Psikolog &amp; Kurucu</p>
+          <p class="t-card__bio">Klinik psikoloji ve pozitif psikoloji alanında 15 yılı aşkın deneyime sahip olan Dr. Kaya, bireysel ve grup terapisi ile mindfulness uygulamalarını harmanlayan bütüncül bir yaklaşım benimsemektedir. İstanbul ve Berlin'de çalışmalarını sürdüren Dr. Kaya, We Academy'nin kuruluş vizyonunun mimarıdır.</p>
+          <a href="#iletisim" class="t-card__cta">Tanış <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="t-card reveal">
+        <div class="t-card__portrait">
+          <div class="portrait-placeholder" aria-label="Fotoğraf yakında eklenecek">
+            <svg viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="100" cy="80" r="38" stroke="#B48A68" stroke-width="0.9" opacity="0.5"/>
+              <path d="M22 240 C22 180 42 158 100 158 C158 158 178 180 178 240" stroke="#B48A68" stroke-width="0.9" opacity="0.5"/>
+            </svg>
+          </div>
+        </div>
+        <div class="t-card__body">
+          <h3 class="t-card__name">Mete Yılmaz</h3>
+          <p class="t-card__role">Felsefeci &amp; Baş Eğitmen</p>
+          <p class="t-card__bio">Stoacılık ve Doğu felsefesi üzerine uzmanlaşan Mete Yılmaz, felsefi düşünceyi günlük yaşama entegre etmeyi araştırmaktadır. Ankara Üniversitesi Felsefe Bölümü'ndeki akademik kariyerinin yanı sıra We Academy bünyesinde felsefi pratikler üzerine gruplar yönetmektedir. Aristoteles etiği ve Stoacı yaşam sanatı üzerine iki kitabı bulunmaktadır.</p>
+          <a href="#iletisim" class="t-card__cta">Tanış <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="t-card reveal">
+        <div class="t-card__portrait">
+          <div class="portrait-placeholder" aria-label="Fotoğraf yakında eklenecek">
+            <svg viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="100" cy="80" r="38" stroke="#B48A68" stroke-width="0.9" opacity="0.5"/>
+              <path d="M22 240 C22 180 42 158 100 158 C158 158 178 180 178 240" stroke="#B48A68" stroke-width="0.9" opacity="0.5"/>
+            </svg>
+          </div>
+        </div>
+        <div class="t-card__body">
+          <h3 class="t-card__name">Ayşe Demir</h3>
+          <p class="t-card__role">Mindfulness Eğitmeni &amp; MBSR Uzmanı</p>
+          <p class="t-card__bio">Oxford Mindfulness Centre'da aldığı eğitimin ardından Türkiye'de MBSR programlarını yaygınlaştıran öncü isimlerden biri olan Ayşe Demir, 8 yıldır bireysel ve kurumsal mindfulness eğitimleri vermektedir. Şu anda İstanbul ve Nürnberg'de aktif olarak çalışmaktadır.</p>
+          <a href="#iletisim" class="t-card__cta">Tanış <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="t-card reveal">
+        <div class="t-card__portrait">
+          <div class="portrait-placeholder" aria-label="Fotoğraf yakında eklenecek">
+            <svg viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="100" cy="80" r="38" stroke="#B48A68" stroke-width="0.9" opacity="0.5"/>
+              <path d="M22 240 C22 180 42 158 100 158 C158 158 178 180 178 240" stroke="#B48A68" stroke-width="0.9" opacity="0.5"/>
+            </svg>
+          </div>
+        </div>
+        <div class="t-card__body">
+          <h3 class="t-card__name">Kemal Arslan</h3>
+          <p class="t-card__role">İş Dünyası Lideri &amp; Liderlik Koçu</p>
+          <p class="t-card__bio">20 yılı aşkın kurumsal liderlik deneyiminin ardından içsel dönüşüm yolculuğuna adım atan Kemal Arslan, bugün iş dünyasında anlam, etik liderlik ve örgütsel şefkat konularında çalışmalar yürütmektedir. We Academy'de iş dünyası topluluğuna yönelik programların tasarımından sorumludur.</p>
+          <a href="#iletisim" class="t-card__cta">Tanış <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     ARISTOTLE QUOTE
+══════════════════════════════════════ -->
+<section class="quote-section">
+  <div class="wc-blob wc-blob--q1" aria-hidden="true"></div>
+  <div class="wc-blob wc-blob--q2" aria-hidden="true"></div>
+  <div class="container">
+    <div class="quote-section__inner">
+      <div class="quote-section__illo" aria-hidden="true">
+        <svg viewBox="0 0 180 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Contemplating seated figure -->
+          <circle cx="90" cy="48" r="24" stroke="#121212" stroke-width="1" opacity=".7"/>
+          <path d="M72 72 C68 90 60 105 58 128 C72 122 90 118 108 122 C106 100 98 86 90 72" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".7"/>
+          <path d="M58 128 C46 136 32 140 22 134" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".7"/>
+          <path d="M108 122 C120 130 134 133 144 128" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".7"/>
+          <path d="M68 86 C60 96 58 105 62 110" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".7"/>
+          <path d="M100 84 C108 94 108 103 104 108" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".7"/>
+          <path d="M62 110 L104 108" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".7"/>
+          <!-- Thought circles -->
+          <circle cx="90" cy="18" r="7" stroke="#CD383E" stroke-width="0.8" opacity=".5"/>
+          <circle cx="107" cy="9" r="4.5" stroke="#CD383E" stroke-width="0.7" opacity=".35"/>
+          <circle cx="120" cy="4" r="2.5" stroke="#CD383E" stroke-width="0.7" opacity=".2"/>
+          <!-- Ground line -->
+          <line x1="12" y1="175" x2="168" y2="175" stroke="#121212" stroke-width="0.5" opacity=".15"/>
+        </svg>
+      </div>
+      <div class="quote-section__text">
+        <div class="quote-section__mark" aria-hidden="true">"</div>
+        <blockquote class="quote-section__quote reveal">
+          Mutluluk, erdemin faaliyete geçirilmesinin ürünüdür — ne sahip olduklarımızda ne de başkalarında bulunur; içimizdedir.
+        </blockquote>
+        <cite class="quote-section__cite reveal">Aristoteles · Nikomakhos'a Etik</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TANIŞMA ÇEMBERİ
+══════════════════════════════════════ -->
+<section class="tanisma" id="tanisma">
+  <div class="wc-blob wc-blob--tanisma" aria-hidden="true"></div>
+  <div class="container">
+    <div class="tanisma__layout">
+
+      <div class="tanisma__left">
+        <p class="label reveal">Tanışma Çemberi</p>
+        <h2 class="tanisma__heading reveal">Derin Sorularla Başlayan Bağlar</h2>
+        <p class="tanisma__sub reveal">"Ne iş yapıyorsun?" yerine içsel sorular soruyor, gerçek bağlar kuruyoruz.</p>
+        <div class="tanisma__illo" aria-hidden="true">
+          <svg viewBox="0 0 220 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Figure left -->
+            <circle cx="60" cy="45" r="20" stroke="#121212" stroke-width="1" opacity=".65"/>
+            <path d="M60 65 C58 85 52 96 46 116" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".65"/>
+            <path d="M60 78 C68 86 76 84 80 76" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".65"/>
+            <path d="M60 78 C52 86 44 84 38 76" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".65"/>
+            <!-- Figure right -->
+            <circle cx="160" cy="45" r="20" stroke="#121212" stroke-width="1" opacity=".65"/>
+            <path d="M160 65 C162 85 168 96 174 116" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".65"/>
+            <path d="M160 78 C152 86 144 84 140 76" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".65"/>
+            <path d="M160 78 C168 86 176 84 180 76" stroke="#121212" stroke-width="1" stroke-linecap="round" opacity=".65"/>
+            <!-- Connection arc -->
+            <path d="M78 40 C110 24 132 24 142 40" stroke="#CD383E" stroke-width="0.9" stroke-dasharray="4 6" stroke-linecap="round" opacity=".7"/>
+            <!-- Concentric circles of community -->
+            <circle cx="110" cy="180" r="52" stroke="#B48A68" stroke-width="0.7" opacity=".35"/>
+            <circle cx="110" cy="180" r="36" stroke="#B48A68" stroke-width="0.6" opacity=".25"/>
+            <circle cx="110" cy="180" r="20" stroke="#B48A68" stroke-width="0.5" opacity=".2"/>
+            <circle cx="110" cy="180" r="5" fill="#CD383E" opacity=".4"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="tanisma__right">
+        <div class="accordion" id="accordion" role="list">
+
+          <div class="acc-item reveal" role="listitem">
+            <button class="acc-header" aria-expanded="false">
+              <span class="acc-num">01</span>
+              <span class="acc-q">Şu sıralar kendinle ilgili fark ettiğin bir şey ne?</span>
+              <span class="acc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <line x1="3" y1="9" x2="15" y2="9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <line x1="9" y1="3" x2="9" y2="15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" class="acc-plus-v"/>
+                </svg>
+              </span>
+            </button>
+            <div class="acc-body">
+              <p>Bu soru, seni yargılamadan gözlemlemeye davet eder. Cevabın herhangi bir şey olabilir — bir alışkanlık, bir his, bir düşünce kalıbı ya da sadece merak ettiğin bir şey.</p>
+            </div>
+          </div>
+
+          <div class="acc-item reveal" role="listitem">
+            <button class="acc-header" aria-expanded="false">
+              <span class="acc-num">02</span>
+              <span class="acc-q">Seni gerçekten 'görülmüş' hissettiren bir anı hatırlıyor musun?</span>
+              <span class="acc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <line x1="3" y1="9" x2="15" y2="9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <line x1="9" y1="3" x2="9" y2="15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" class="acc-plus-v"/>
+                </svg>
+              </span>
+            </button>
+            <div class="acc-body">
+              <p>Gerçek bağlantı, anlaşılmakla başlar. Bu soruyla, hayatınızda sizi tam olarak gören biri ya da bir an üzerine derin bir düşünce yolculuğuna çıkıyoruz.</p>
+            </div>
+          </div>
+
+          <div class="acc-item reveal" role="listitem">
+            <button class="acc-header" aria-expanded="false">
+              <span class="acc-num">03</span>
+              <span class="acc-q">İyileşme sence bırakmak mı, kabul etmek mi?</span>
+              <span class="acc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <line x1="3" y1="9" x2="15" y2="9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <line x1="9" y1="3" x2="9" y2="15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" class="acc-plus-v"/>
+                </svg>
+              </span>
+            </button>
+            <div class="acc-body">
+              <p>Bu soru, büyüme ve iyileşme konusundaki kişisel anlayışınızı keşfetmeye davet eder. İkisi arasındaki fark, kişiden kişiye farklı anlamlar taşıyabilir.</p>
+            </div>
+          </div>
+
+          <div class="acc-item reveal" role="listitem">
+            <button class="acc-header" aria-expanded="false">
+              <span class="acc-num">04</span>
+              <span class="acc-q">Hayatında seni 'yavaşlamaya' davet eden bir deneyim yaşadın mı?</span>
+              <span class="acc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <line x1="3" y1="9" x2="15" y2="9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <line x1="9" y1="3" x2="9" y2="15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" class="acc-plus-v"/>
+                </svg>
+              </span>
+            </button>
+            <div class="acc-body">
+              <p>Hız çağında yavaşlamak bir cesaret eylemidir. Sizi durduran, nefes almanıza izin veren o anlar çoğu zaman en değerli dönüşümlerin başlangıcıdır.</p>
+            </div>
+          </div>
+
+          <div class="acc-item reveal" role="listitem">
+            <button class="acc-header" aria-expanded="false">
+              <span class="acc-num">05</span>
+              <span class="acc-q">İçindeki yargılayıcı sesi en son ne zaman susturmayı başardın?</span>
+              <span class="acc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <line x1="3" y1="9" x2="15" y2="9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <line x1="9" y1="3" x2="9" y2="15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" class="acc-plus-v"/>
+                </svg>
+              </span>
+            </button>
+            <div class="acc-body">
+              <p>İç eleştirmenle barışmak, öz-şefkatin en önemli adımlarından biridir. Bu soruyla, kendi sesinize olan ilişkinizi keşfediyoruz.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     BLOG
+══════════════════════════════════════ -->
+<section class="blog" id="blog">
+  <div class="container">
+    <div class="blog__header">
+      <p class="label reveal">Dergimiz</p>
+      <div class="blog__header-row">
+        <h2 class="blog__heading reveal">Okuma Köşesi</h2>
+        <a href="blog.html" class="blog__all reveal">Tüm Yazılar <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="blog__grid">
+      <article class="blog-card reveal">
+        <a href="blog.html" class="blog-card__img-wrap" aria-label="Makaleyi oku: Sessizliğin İçindeki Cevap">
+          <div class="blog-card__img-placeholder">
+            <svg viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="640" height="400" fill="#ECE8E3"/>
+              <circle cx="320" cy="200" r="110" stroke="#B48A68" stroke-width="0.8" opacity=".25"/>
+              <circle cx="320" cy="200" r="75" stroke="#B48A68" stroke-width="0.7" opacity=".18"/>
+              <!-- Seated figure centre -->
+              <circle cx="320" cy="168" r="22" stroke="#B48A68" stroke-width="1" opacity=".45"/>
+              <path d="M305 190 C300 212 294 226 288 244" stroke="#B48A68" stroke-width="1" stroke-linecap="round" opacity=".45"/>
+              <path d="M335 190 C340 212 346 226 352 244" stroke="#B48A68" stroke-width="1" stroke-linecap="round" opacity=".45"/>
+              <path d="M288 244 C300 249 340 249 352 244" stroke="#B48A68" stroke-width="1" stroke-linecap="round" opacity=".45"/>
+              <!-- Sound/silence waves -->
+              <path d="M246 165 C234 150 230 132 238 116" stroke="#CD383E" stroke-width="0.8" stroke-linecap="round" opacity=".22"/>
+              <path d="M232 172 C216 152 212 126 222 106" stroke="#CD383E" stroke-width="0.7" stroke-linecap="round" opacity=".14"/>
+              <path d="M394 165 C406 150 410 132 402 116" stroke="#CD383E" stroke-width="0.8" stroke-linecap="round" opacity=".22"/>
+              <path d="M408 172 C424 152 428 126 418 106" stroke="#CD383E" stroke-width="0.7" stroke-linecap="round" opacity=".14"/>
+            </svg>
+          </div>
+          <div class="blog-card__img-overlay"></div>
+        </a>
+        <div class="blog-card__body">
+          <span class="blog-card__cat">Mindfulness</span>
+          <h3 class="blog-card__title">
+            <a href="blog.html">Sessizliğin İçindeki Cevap: Neden Kendimizi Duymakta Bu Kadar Zorlanıyoruz?</a>
+          </h3>
+          <p class="blog-card__excerpt">Modern çağın en sessiz krizi: Kendi sesimizi duymayı unutmak. Stoacılık, Budist mindfulness ve pozitif psikoloji ışığında öz-farkındalığın neden bir lüks değil, temel bir ihtiyaç olduğunu keşfediyoruz.</p>
+          <div class="blog-card__foot">
+            <span class="blog-card__date">28.03.2026</span>
+            <a href="blog.html" class="blog-card__read">Oku <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     NEWSLETTER
+══════════════════════════════════════ -->
+<section class="newsletter" id="iletisim">
+  <div class="wc-blob wc-blob--nl" aria-hidden="true"></div>
+  <div class="container">
+    <div class="newsletter__inner">
+      <div class="newsletter__content">
+        <p class="label reveal">Bülten</p>
+        <h2 class="newsletter__heading reveal">Haftalık Bilgelik Notları</h2>
+        <p class="newsletter__sub reveal">Mindfulness, felsefe ve kişisel gelişim üzerine seçkilerimizi her hafta gelen kutunuza ulaştıralım.</p>
+      </div>
+      <div class="newsletter__form-wrap reveal">
+        <form class="newsletter__form" id="newsletterForm" novalidate>
+          <div class="newsletter__row">
+            <label for="nlEmail" class="sr-only">E-posta adresiniz</label>
+            <input type="email" id="nlEmail" name="email" class="newsletter__input" placeholder="E-posta adresiniz" required autocomplete="email" />
+            <button type="submit" class="btn btn--red">Abone Ol</button>
+          </div>
+          <p class="newsletter__error" id="nlError" role="alert" aria-live="polite">Lütfen geçerli bir e-posta adresi girin.</p>
+        </form>
+        <p class="newsletter__success" id="nlSuccess" aria-live="polite">Hoş geldiniz. Bilgelik notları yolda.</p>
+        <!-- Envelope illustration -->
+        <div class="newsletter__illo" aria-hidden="true">
+          <svg viewBox="0 0 180 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="20" width="160" height="60" rx="4" stroke="#B48A68" stroke-width="1" opacity=".35"/>
+            <path d="M10 24 L90 65 L170 24" stroke="#B48A68" stroke-width="1" stroke-linecap="round" opacity=".35"/>
+            <line x1="10" y1="80" x2="55" y2="52" stroke="#B48A68" stroke-width="0.8" stroke-linecap="round" opacity=".25"/>
+            <line x1="170" y1="80" x2="125" y2="52" stroke="#B48A68" stroke-width="0.8" stroke-linecap="round" opacity=".25"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     LOCATIONS
+══════════════════════════════════════ -->
+<section class="locations">
+  <div class="container">
+    <div class="locations__layout">
+      <div class="locations__left">
+        <p class="label reveal">Nerelerdeyiz?</p>
+        <h2 class="locations__heading reveal">Sınırları Aşıyoruz</h2>
+        <p class="locations__sub reveal">Türkiye'nin dört bir yanından ve Avrupa'dan topluluğumuza katılan insanlarla büyüyen bir ağ.</p>
+        <ul class="locations__list" role="list">
+          <li class="locations__item reveal"><span class="locations__dot" aria-hidden="true"></span>İstanbul</li>
+          <li class="locations__item reveal"><span class="locations__dot" aria-hidden="true"></span>Ankara</li>
+          <li class="locations__item reveal"><span class="locations__dot" aria-hidden="true"></span>İzmir</li>
+          <li class="locations__item reveal"><span class="locations__dot" aria-hidden="true"></span>Hatay</li>
+          <li class="locations__item reveal"><span class="locations__dot" aria-hidden="true"></span>Almanya / Nürnberg</li>
+        </ul>
+      </div>
+      <div class="locations__right" aria-hidden="true">
+        <svg viewBox="0 0 320 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Nodes -->
+          <circle cx="110" cy="80" r="7" fill="#CD383E" opacity=".75"/>
+          <text x="124" y="84" fill="#121212" font-family="Manrope,sans-serif" font-size="10" opacity=".55">İstanbul</text>
+          <circle cx="168" cy="128" r="7" fill="#CD383E" opacity=".75"/>
+          <text x="182" y="132" fill="#121212" font-family="Manrope,sans-serif" font-size="10" opacity=".55">Ankara</text>
+          <circle cx="78" cy="152" r="7" fill="#CD383E" opacity=".75"/>
+          <text x="92" y="156" fill="#121212" font-family="Manrope,sans-serif" font-size="10" opacity=".55">İzmir</text>
+          <circle cx="200" cy="200" r="7" fill="#CD383E" opacity=".75"/>
+          <text x="214" y="204" fill="#121212" font-family="Manrope,sans-serif" font-size="10" opacity=".55">Hatay</text>
+          <circle cx="86" cy="38" r="7" fill="#B48A68" opacity=".75"/>
+          <text x="100" y="42" fill="#121212" font-family="Manrope,sans-serif" font-size="10" opacity=".55">Nürnberg</text>
+          <!-- Connection lines -->
+          <line x1="110" y1="80" x2="168" y2="128" stroke="#B48A68" stroke-width="0.9" stroke-dasharray="4 6" opacity=".45"/>
+          <line x1="110" y1="80" x2="78" y2="152" stroke="#B48A68" stroke-width="0.9" stroke-dasharray="4 6" opacity=".45"/>
+          <line x1="168" y1="128" x2="200" y2="200" stroke="#B48A68" stroke-width="0.9" stroke-dasharray="4 6" opacity=".45"/>
+          <line x1="78" y1="152" x2="200" y2="200" stroke="#B48A68" stroke-width="0.9" stroke-dasharray="4 6" opacity=".45"/>
+          <line x1="86" y1="38" x2="110" y2="80" stroke="#B48A68" stroke-width="0.9" stroke-dasharray="4 6" opacity=".45"/>
+          <!-- Outer shape -->
+          <ellipse cx="150" cy="145" rx="135" ry="125" stroke="#B48A68" stroke-width="0.6" opacity=".18"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FINAL CTA
+══════════════════════════════════════ -->
+<section class="final-cta">
+  <div class="wc-blob wc-blob--cta" aria-hidden="true"></div>
+  <div class="container">
+    <div class="final-cta__inner">
+      <h2 class="final-cta__heading reveal">Yolculuğa Katılmaya Hazır mısın?</h2>
+      <p class="final-cta__sub reveal">We Academy topluluğuna dahil ol.<br />Birlikte büyüyelim, birlikte dönüşelim.</p>
+      <div class="final-cta__btns reveal">
+        <a href="#ekip" class="btn btn--dark">Ekibimizi Tanı</a>
+        <a href="#tanisma" class="btn btn--outline-dark">Tanışma Çemberi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer class="footer">
+  <div class="wc-blob wc-blob--f1" aria-hidden="true"></div>
+  <div class="wc-blob wc-blob--f2" aria-hidden="true"></div>
+  <div class="footer__illo" aria-hidden="true">
+    <svg viewBox="0 0 900 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Community circle of figures -->
+      <circle cx="450" cy="70" r="55" stroke="#121212" stroke-width="0.5" opacity=".12"/>
+      <!-- Three small figures -->
+      <circle cx="450" cy="28" r="9" stroke="#121212" stroke-width="0.8" opacity=".2"/>
+      <path d="M450 37 L450 58" stroke="#121212" stroke-width="0.8" stroke-linecap="round" opacity=".2"/>
+      <circle cx="496" cy="52" r="9" stroke="#121212" stroke-width="0.8" opacity=".2"/>
+      <path d="M496 61 L496 82" stroke="#121212" stroke-width="0.8" stroke-linecap="round" opacity=".2"/>
+      <circle cx="404" cy="52" r="9" stroke="#121212" stroke-width="0.8" opacity=".2"/>
+      <path d="M404 61 L404 82" stroke="#121212" stroke-width="0.8" stroke-linecap="round" opacity=".2"/>
+      <!-- Connection lines -->
+      <line x1="450" y1="37" x2="492" y2="54" stroke="#CD383E" stroke-width="0.5" opacity=".15"/>
+      <line x1="450" y1="37" x2="408" y2="54" stroke="#CD383E" stroke-width="0.5" opacity=".15"/>
+      <line x1="408" y1="62" x2="492" y2="62" stroke="#CD383E" stroke-width="0.5" opacity=".15"/>
+    </svg>
+  </div>
+  <div class="container">
+    <div class="footer__top">
+      <a href="#" class="footer__logo" aria-label="We Academy">
+        <span class="logo-circle">We</span>
+        <span class="logo-wordmark">ACADEMY</span>
+      </a>
+      <nav class="footer__nav" aria-label="Alt site navigasyonu">
+        <a href="#hakkimizda" class="footer__link">Hakkımızda</a>
+        <a href="#ekip" class="footer__link">Ekip</a>
+        <a href="#blog" class="footer__link">Blog</a>
+        <a href="#tanisma" class="footer__link">Tanışma Çemberi</a>
+        <a href="#iletisim" class="footer__link">Bize Ulaşın</a>
+      </nav>
+    </div>
+    <div class="footer__divider" aria-hidden="true"></div>
+    <div class="footer__bottom">
+      <p class="footer__tagline">İyilik ve Bilgelik Akademisi</p>
+      <p class="footer__copy">&copy; 2026 We Academy. Tüm hakları saklıdır.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
